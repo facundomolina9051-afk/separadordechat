@@ -1,0 +1,2 @@
+# separadordechat
+SeparadorChatplugin
