@@ -1,0 +1,13 @@
+name: ChatPorMundo
+version: '1.0'
+main: com.ejemplo.chatpormundo.ChatPorMundo
+api-version: '26.3'
+commands:
+  jtchat:
+    description: Junta el chat de dos mundos
+    usage: /jtchat <mundo_origen> <mundo_destino>
+    permission: chatpormundo.admin
+permissions:
+  chatpormundo.admin:
+    description: Permite administrar ChatPorMundo
+    default: op
